@@ -1,0 +1,16 @@
+[
+ {
+  "text": "Buy milk",
+  "title": "Groceries",
+  "geo": [
+   100,
+   100,
+   350,
+   450
+  ],
+  "color": "#fef9c3",
+  "icon_file": null,
+  "pinned": false,
+  "font_size": 12
+ }
+]

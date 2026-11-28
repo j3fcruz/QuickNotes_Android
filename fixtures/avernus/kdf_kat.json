@@ -1,0 +1,12 @@
+{
+  "password": "katpassword",
+  "salt_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "enc_key_hex": "aafbb052561a399b8a9a864cb94580301b197430a8324410b4d4761eac08fec6",
+  "auth_key_hex": "5f52783958c8effb3364c8e3c7450fe3d42d5ae5b6d2c4c53442e0390fc67e7b2df8d3556cabf05d766eb9c4fd299ad3",
+  "argon2id": {
+    "t": 5,
+    "m_kib": 262144,
+    "p": 4
+  },
+  "hkdf_info": "CryptVault-Pro-v4-Maximum-Security"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "text": "Magandang umaga! Ñandú, niño, ¿kumusta? Mahal kita 💙\n日本語 ελληνικά العربية 👨‍👩‍👧‍👦🇵🇭",
+    "title": "Pagbati 🇵🇭 Ang Ñ",
+    "geo": [
+      100,
+      100,
+      350,
+      450
+    ],
+    "color": "#fef9c3",
+    "icon_file": null,
+    "pinned": false,
+    "font_size": 12
+  },
+  {
+    "text": "one",
+    "title": "A",
+    "geo": [
+      100,
+      100,
+      350,
+      450
+    ],
+    "color": "#dbeafe",
+    "icon_file": null,
+    "pinned": true,
+    "font_size": 12
+  },
+  {
+    "text": "two",
+    "title": "B",
+    "geo": [
+      100,
+      100,
+      350,
+      450
+    ],
+    "color": "#dcfce7",
+    "icon_file": null,
+    "pinned": false,
+    "font_size": 12
+  },
+  {
+    "text": "three\nlines\nhere",
+    "title": "C",
+    "geo": [
+      100,
+      100,
+      350,
+      450
+    ],
+    "color": "#fef9c3",
+    "icon_file": null,
+    "pinned": false,
+    "font_size": 16
+  }
+]

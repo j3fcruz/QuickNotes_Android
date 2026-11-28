@@ -1,0 +1,18 @@
+PASS bad_magic -> BAD_MAGIC
+PASS chacha20 -> decrypts & matches
+PASS corrupt_ciphertext -> INTEGRITY
+PASS corrupt_hmac -> INTEGRITY
+PASS empty -> decrypts & matches
+PASS keyfile -> decrypts & matches
+PASS long -> decrypts & matches
+PASS modified_cipher -> INTEGRITY
+PASS modified_nonce -> INTEGRITY
+PASS modified_profile -> SUCCESS_PROFILE_BYTE_IGNORED
+PASS multiple -> decrypts & matches
+PASS single -> decrypts & matches
+PASS special -> decrypts & matches
+PASS truncated -> TOO_SHORT
+PASS unicode -> decrypts & matches
+PASS unsupported_cipher -> UNSUPPORTED_CIPHER
+PASS unsupported_version -> UNSUPPORTED_VERSION
+PASS wrong_password -> WRONG_PASSWORD

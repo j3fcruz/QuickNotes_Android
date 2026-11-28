@@ -1,0 +1,28 @@
+== compile core-crypto
+== compile avernus-compat
+== compile core-domain
+== compile tests core-crypto
+== run tests core-crypto
+JUnit version 4.13.2
+....................
+Time: 1.227
+
+OK (20 tests)
+
+== compile tests avernus-compat
+== run tests avernus-compat
+JUnit version 4.13.2
+.........................
+Time: 37.38
+
+OK (25 tests)
+
+== compile tests core-domain
+== run tests core-domain
+JUnit version 4.13.2
+.......................................................................
+Time: 15.025
+
+OK (71 tests)
+
+exit=0

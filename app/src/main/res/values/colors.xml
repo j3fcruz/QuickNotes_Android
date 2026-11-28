@@ -1,0 +1,4 @@
+<resources>
+    <!-- Splash/window background; must match QuickNotesTheme background so there is no flash before Compose draws. -->
+    <color name="qn_window_bg">#F5F7FA</color>
+</resources>

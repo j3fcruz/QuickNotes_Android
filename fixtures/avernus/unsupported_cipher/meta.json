@@ -1,0 +1,8 @@
+{
+  "password": "Mabuhay!Pass-2026",
+  "cipher": 1,
+  "keyfile": false,
+  "container_version": 4,
+  "generator": "original Avernus crypto_ops.encrypt_data",
+  "expect_error": "UNSUPPORTED_CIPHER"
+}
